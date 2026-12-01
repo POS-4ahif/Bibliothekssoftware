@@ -1,0 +1,6 @@
+{
+  "venvPath": "src/backend",
+  "venv": ".venv",
+  "extraPaths": ["src/backend"],
+  "typeCheckingMode": "standard"
+}
